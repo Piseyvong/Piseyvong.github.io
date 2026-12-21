@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Pisey Vong | Independent Research"
+title: "Pisey Vong"
 author_profile: false
 ---
 
