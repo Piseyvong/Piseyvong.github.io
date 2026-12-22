@@ -92,7 +92,7 @@ analytics:
 include:
   - .htaccess
   - _pages
-  exclude:
+exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
